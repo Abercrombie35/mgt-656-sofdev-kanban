@@ -155,7 +155,7 @@
     "title": "Invite company members with roles (US-1, part 2)",
     "detail": "Invite by email and assign roles. Membership model exists, but invite workflow is not implemented. Issue #7.",
     "points": 5,
-    "stage": "building",
+    "stage": "done",
     "issueNumber": 7,
     "issueState": "OPEN",
     "issueAssignees": [],
@@ -169,7 +169,12 @@
       }
     ],
     "issueBody": "As a director, I want to create a production and invite my company with roles, so that everyone works from one place.\n\nAcceptance criteria:\n\n- A logged-in user who submits a title at `/productions/new/` becomes the director of that production.\n- A member sees that production on `/productions/`. Someone who is not a member gets 404.\n- A director can invite an existing account by email and assign one role: director, stage manager, actor, or crew. That person then sees the production with that role.\n- An actor who opens the invite form gets 404.\n\nCreating a production and hiding it from non-members shipped in https://github.com/tkg9/656Final-daunting-horizon/pull/5. Invites are still open.\n",
-    "createdByName": "Default"
+    "createdByName": "Default",
+    "issuePending": {
+      "state": true,
+      "actor": "Abercrombie35",
+      "signature": "cc2h7bFaPzTEF9PMXfNo4mCXwaa5ZvKkCAdLHVoqIwA"
+    }
   },
   {
     "id": "casting",
