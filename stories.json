@@ -301,7 +301,7 @@
     "title": "New Domain",
     "detail": "The website can be accessed by stagecraft.stream",
     "points": 2,
-    "stage": "wip",
+    "stage": "ready",
     "createdByName": "Thomas Gould",
     "createdByLogin": "tkg9",
     "createdAt": "2026-11-27T16:29:10.986Z",
@@ -311,7 +311,7 @@
       "state": true,
       "content": true,
       "actor": "tkg9",
-      "signature": "ApKVggjHkV3ZSxtJn7NpW1lj5xbFzFBC8coyMe3gVdU"
+      "signature": "dv6T1p4I0ZyGof2pS868FkpPysgsGolG80vJHs3F4TM"
     }
   }
 ]
