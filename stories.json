@@ -266,7 +266,7 @@
     "title": "Script-line cue sheet and printing (US-8)",
     "detail": "Persist line-level references and attach lighting, sound and set changes; print cue sheets. Issue #15.",
     "points": 8,
-    "stage": "building",
+    "stage": "done",
     "issueNumber": 15,
     "issueState": "OPEN",
     "issueAssignees": [],
@@ -275,7 +275,12 @@
     ],
     "issueRelated": [],
     "issueBody": "As a stage manager, I want to attach lighting, sound and set cues to script lines and print a cue sheet, so that the crew can run the show.\n\nAcceptance criteria:\n\n- A stage manager can attach a lighting, sound, or set cue to a line.\n- A cue sheet lists those cues in script order.\n- An actor cannot edit cues.\n",
-    "createdByName": "Default"
+    "createdByName": "Default",
+    "issuePending": {
+      "state": true,
+      "actor": "Abercrombie35",
+      "signature": "BLI6H-u8IlAofei25fNZ0CzuunTPK1hDMbnOUkgIoR0"
+    }
   },
   {
     "id": "inventory",
