@@ -364,5 +364,23 @@
       "actor": "Abercrombie35",
       "signature": "cMaT2Kjf9dgUHBcjWjNtbDUZqZ8ZIKaVxdsmNBw5B6E"
     }
+  },
+  {
+    "id": "b36d0b7d-0ea2-4a1d-bb98-ba91fed22ee4",
+    "title": "Test site UI/UX and make it mobile first",
+    "detail": "Requested by Hrishikesh Kayshap (@hrishikayshap). Test the current site's UI/UX and improve it with a mobile-first approach, preserving the existing design. Check key journeys on phone, tablet and desktop: login, productions, company invitations, scripts, rehearsals, attendance and cue sheets. Record usability issues and fix responsive layouts, navigation, form usability, touch targets and readability. Acceptance criteria: key flows work on small screens without unintended horizontal scrolling; controls are usable by touch and keyboard; desktop layouts remain usable; findings and fixes are documented.",
+    "points": 3,
+    "stage": "backlog",
+    "createdByName": "hrishikayshap",
+    "createdByLogin": "Abercrombie35",
+    "createdAt": "2026-12-02T20:45:27.092Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "Abercrombie35",
+      "signature": "1GA5RcMKqzEzaLhQ1DJzfWwRS5ezTc9vPu8W-bR_pQo"
+    }
   }
 ]
