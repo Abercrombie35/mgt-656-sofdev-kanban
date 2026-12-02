@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { seed } from './seed.mjs';
-import { applyChange } from './model.mjs';
+import { applyChange, removeCard } from './model.mjs';
 test('seed has unique identifiers and valid points',()=>{
   assert.equal(new Set(seed.map(s=>s.id)).size,seed.length);
   assert.equal(seed.filter(s=>s.stage==='done').length,12);
@@ -36,4 +36,11 @@ test('WIP is a valid stage for adding, editing and moving cards',()=>{
   const moved=applyChange(added,{type:'move',id:'w',stage:'ready'});
   assert.equal(moved[0].stage,'ready');
   assert.equal(applyChange(moved,{type:'edit',id:'w',card})[0].stage,'wip');
+});
+test('remove drops only the named card without mutating original',()=>{
+  const removed=removeCard(seed,'google');
+  assert.equal(removed.length,seed.length-1);
+  assert.equal(removed.some(s=>s.id==='google'),false);
+  assert.equal(seed.some(s=>s.id==='google'),true);
+  assert.throws(()=>removeCard(seed,'missing'));
 });

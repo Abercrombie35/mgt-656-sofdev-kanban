@@ -5,6 +5,12 @@ with the local StageCraft proposal and November 13 progress snapshot as an
 initial set of suggested stories. Verify the current team repository before
 treating those statuses as authoritative.
 
+AI agents can use the board too. Any teammate with write access to this
+repository can connect an agent such as Claude Code, signing in with a
+personal GitHub token, and ask it to list, add, edit and move cards. The
+step-by-step login is under
+[MCP server for AI agents](#mcp-server-for-ai-agents) below.
+
 ## How collaboration works
 
 GitHub OAuth identifies each person without requesting repository access from
@@ -79,3 +85,89 @@ Redeploy Vercel before enabling the webhook. GitHub issue changes now trigger
 server-side synchronization without a browser tab; browser polling remains
 a fallback. Board edits also attempt server-side synchronization immediately
 after being saved.
+
+## MCP server for AI agents
+
+`/api/mcp` is a Model Context Protocol endpoint (stateless Streamable HTTP)
+on the same deployment, so an agent such as Claude Code can read and manage
+the board. It uses the same storage, validation and issue queue as the web UI.
+
+| Tool | Effect |
+| --- | --- |
+| `list_cards` | Read-only. All cards, or one column (`stage`), or cards whose linked GitHub issue is assigned to a login (`assignee`). |
+| `get_card` | Read-only. One card by id, with its linked issue body. |
+| `create_card` | Add a card (`title`; optional `detail`, `points`, `stage`). |
+| `update_card` | Change any of title, detail, points or column. |
+| `move_card` | Move a card to another column. |
+| `delete_card` | Remove a card that is not linked to a GitHub issue. |
+
+### Log in and connect
+
+1. **Check you have access.** You must be a collaborator with write access
+   on this repository, the same requirement as for using the board in a
+   browser. If you can move cards on the board, you qualify.
+2. **Create a token.** On github.com, click your profile picture, then
+   Settings > Developer settings > Personal access tokens > Fine-grained
+   tokens > Generate new token
+   (https://github.com/settings/personal-access-tokens).
+   - Token name: anything you will recognize, for example
+     `StageCraft board MCP`.
+   - Expiration: pick a date.
+   - Repository access: leave "Public repositories" (read-only) selected.
+   - Permissions: add none.
+
+   Click Generate token and copy it straight away; GitHub will not show it
+   again. The token needs no permissions because the board only uses it to
+   learn who you are. For the same reason, do not paste in the output of
+   `gh auth token` or any other token that can change your repositories.
+3. **Connect.** In a terminal, run this with your token pasted in place of
+   `<your-token>`:
+
+   ```
+   claude mcp add --transport http kanban https://mgt-656-sofdev-kanban.vercel.app/api/mcp --header "Authorization: Bearer <your-token>"
+   ```
+
+   To check it worked, run `claude mcp list` and look for `kanban` shown as
+   connected, then start Claude Code and ask it to list the cards on the
+   kanban board. Any other MCP client that supports Streamable HTTP with a
+   custom header connects the same way.
+4. **What you will see.** Cards the agent creates say
+   `Added by: Your Name (via MCP)` on the board, and every agent edit is
+   recorded in the board history as `Update board by @your-login via MCP`.
+5. **Revoke or replace the token.** Delete it at
+   https://github.com/settings/personal-access-tokens; it stops working
+   here within five minutes. To switch to a new one, run
+   `claude mcp remove kanban` and repeat step 3 with the new token.
+6. **If it does not connect.**
+   - `401`: the token is missing, mistyped, expired or deleted. Make a new
+     one (step 2) and reconnect (step 5).
+   - `403`: your GitHub account does not have write access to this
+     repository. Ask the repository owner to add you as a collaborator.
+   - `503`: GitHub could not be reached. Wait a minute and try again.
+
+### How sign-in works
+
+There is nothing for the repository owner to configure: no token or
+variable is added to Vercel.
+
+- The token is sent to GitHub's `/user` to learn the caller's login, and
+  nowhere else. It is never logged or stored; the login is remembered in
+  memory for five minutes under a SHA-256 hash of the token.
+- Write permission on this repository is checked on every request with the
+  board's own credentials, so a token alone grants nothing, and removing a
+  collaborator cuts off their agent immediately.
+
+### Behaviour to expect
+
+- Agent edits are committed to `board-data` as
+  `Update board by @LOGIN via MCP` with the caller's login, and cards an
+  agent creates show `(via MCP)` after the caller's name.
+- As in the web UI, a new card is queued to open a GitHub issue in the
+  source repository, and moving a linked card into or out of Done queues
+  closing or reopening its issue.
+- Cards linked to a GitHub issue and the original audited stories cannot be
+  deleted, because issue synchronization would add them back. Move them to
+  Done instead.
+
+`npm test` exercises the endpoint with the official MCP client against an
+in-memory stand-in for GitHub; it never contacts the live board.
