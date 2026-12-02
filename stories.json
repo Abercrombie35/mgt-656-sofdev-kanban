@@ -229,7 +229,7 @@
     "title": "Record rehearsal attendance (US-6)",
     "detail": "Stage manager records attendance and tracks missed rehearsals. Issue #13.",
     "points": 3,
-    "stage": "building",
+    "stage": "done",
     "issueNumber": 13,
     "issueState": "OPEN",
     "issueAssignees": [],
@@ -238,7 +238,12 @@
     ],
     "issueRelated": [],
     "issueBody": "As a stage manager, I want to take attendance at a rehearsal, so that we track who missed what.\n\nAcceptance criteria:\n\n- A stage manager can mark each called actor present or absent.\n- A director can view that record.\n- An actor cannot change attendance.\n",
-    "createdByName": "Default"
+    "createdByName": "Default",
+    "issuePending": {
+      "state": true,
+      "actor": "Abercrombie35",
+      "signature": "v0yQ0GQZ19M9fk3BKPyIE0bo41ZbaVBnwI7FqUv_mwM"
+    }
   },
   {
     "id": "actor",
