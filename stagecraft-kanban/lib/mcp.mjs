@@ -1,11 +1,12 @@
-// MCP tools for the sprint board. Every call acts as one GitHub collaborator
-// and goes through the same store and issue queue as the web UI.
+// MCP tools for the sprint board. Every call acts as the GitHub collaborator
+// identified by the endpoint and goes through the same store and issue queue
+// as the web UI.
 import {McpServer} from '@modelcontextprotocol/sdk/server/mcp.js';
 import {z} from 'zod';
 import {stages,points,removeCard} from './model.mjs';
 import {seed} from './seed.mjs';
 import {sourceRepo} from './live-issues.mjs';
-import {config,permission,board,BoardConflict,verifiedPending,saveAndSync,authorFor,stageChange} from './store.mjs';
+import {board,BoardConflict,verifiedPending,saveAndSync,authorFor,stageChange} from './store.mjs';
 
 export const loginPattern=/^[a-z\d-]{1,39}$/i;
 const id=z.string().regex(/^[\w-]{1,64}$/).describe('Card id as returned by list_cards.');
@@ -31,17 +32,11 @@ function editable(stories,cardId,c){
   return card;
 }
 
-export function boardServer(login){
-  async function access(){
-    const c=config();
-    if(!await permission(login,c))throw new Error('Repository write access is required.');
-    return c;
-  }
+export function boardServer(login,c){
   async function write(build){
-    const c=await access();
     for(let attempt=1;;attempt++){
       const current=await board(c);
-      const next=await build(current.stories,c);
+      const next=await build(current.stories);
       try{
         const saved=await saveAndSync(c,current,next.stories,`Update board by @${login} via MCP`);
         return {id:next.id,stories:saved.stories};
@@ -66,7 +61,7 @@ export function boardServer(login){
     },
     annotations:{readOnlyHint:true,openWorldHint:false}
   },async({stage,assignee})=>{
-    const cards=(await board(await access())).stories.filter(s=>(!stage||s.stage===stage)&&
+    const cards=(await board(c)).stories.filter(s=>(!stage||s.stage===stage)&&
       (!assignee||(s.issueAssignees||[]).some(a=>a.toLowerCase()===assignee.toLowerCase())));
     return text({count:cards.length,cards:cards.map(({issueBody,...card})=>view(card))});
   });
@@ -75,13 +70,13 @@ export function boardServer(login){
     description:'Get one card by id, including the body of its linked GitHub issue when it has one.',
     inputSchema:{id},
     annotations:{readOnlyHint:true,openWorldHint:false}
-  },async({id})=>text(view(find((await board(await access())).stories,id))));
+  },async({id})=>text(view(find((await board(c)).stories,id))));
   server.registerTool('create_card',{
     title:'Create card',
     description:'Add a card to the board. As in the web UI, a new card is queued to open a matching GitHub issue in '+sourceRepo+' once issue synchronization is configured.',
     inputSchema:{...fields,detail:fields.detail.default(''),points:fields.points.default(3),stage:fields.stage.default('backlog')},
     annotations:{readOnlyHint:false,destructiveHint:false,idempotentHint:false}
-  },async card=>changed(await write(async(stories,c)=>{
+  },async card=>changed(await write(async stories=>{
     const author=await authorFor(login,c);
     if(!author)throw new Error('Unable to verify the GitHub display name. Try again.');
     return stageChange(c,stories,{type:'add',card},login,{...author,name:author.name+' (via MCP)'});
@@ -93,7 +88,7 @@ export function boardServer(login){
     annotations:{readOnlyHint:false,destructiveHint:true,idempotentHint:true}
   },async({id,...given})=>{
     if(!Object.values(given).some(value=>value!==undefined))throw new Error('Provide at least one field to change.');
-    return changed(await write((stories,c)=>{
+    return changed(await write(stories=>{
       const {title,detail,points,stage}=editable(stories,id,c);
       return stageChange(c,stories,{type:'edit',id,card:{title,detail,points,stage,...given}},login);
     }));
@@ -103,7 +98,7 @@ export function boardServer(login){
     description:'Move a card to another column. Moving a card linked to a GitHub issue into or out of done queues closing or reopening that issue.',
     inputSchema:{id,stage:stage.describe('Column to move the card to.')},
     annotations:{readOnlyHint:false,destructiveHint:false,idempotentHint:true}
-  },async({id,stage})=>changed(await write((stories,c)=>{
+  },async({id,stage})=>changed(await write(stories=>{
     editable(stories,id,c);
     return stageChange(c,stories,{type:'move',id,stage},login);
   })));
