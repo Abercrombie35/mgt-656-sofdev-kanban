@@ -318,5 +318,23 @@
       "actor": "Abercrombie35",
       "signature": "WW3UU2xt--Rys5V-7Yihd7KRmIF0RijHSx4mpgVygVE"
     }
+  },
+  {
+    "id": "62e724ce-bf64-43bb-8598-2f15d4825f28",
+    "title": "Develop UX with Replit (US-",
+    "detail": "UI/UX for the wbesite",
+    "points": 5,
+    "stage": "backlog",
+    "createdByName": "hrishikayshap",
+    "createdByLogin": "Abercrombie35",
+    "createdAt": "2026-12-02T19:49:08.469Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "Abercrombie35",
+      "signature": "gywpxasyBMzufN2-1QGXUo4p43ul6761WxMLSVkbpdQ"
+    }
   }
 ]
