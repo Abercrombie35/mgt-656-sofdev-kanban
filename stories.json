@@ -400,5 +400,23 @@
       "actor": "tkg9",
       "signature": "Euj9FaTyZ1IVXa5zl1BvBUzJqncskynHk1IUk30HmIE"
     }
+  },
+  {
+    "id": "5b7f0914-86e6-49cc-9c13-90202a057bbc",
+    "title": "Profile feature for Cast book",
+    "detail": "User can edit their profile for how they will appear on the program",
+    "points": 3,
+    "stage": "backlog",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-02T21:23:56.975Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "oB5FQbkh9I4mSOL-9aP94PldpJDRJ5Hz4fRCxPfO8FM"
+    }
   }
 ]
