@@ -341,5 +341,23 @@
       "actor": "Abercrombie35",
       "signature": "gywpxasyBMzufN2-1QGXUo4p43ul6761WxMLSVkbpdQ"
     }
+  },
+  {
+    "id": "5f464084-546f-4f6d-87d3-9f00355126c0",
+    "title": "App Development (iOS)",
+    "detail": "Develop an iOS app to be deployed on TestFlight using existing codebase.",
+    "points": 13,
+    "stage": "backlog",
+    "createdByName": "hrishikayshap",
+    "createdByLogin": "Abercrombie35",
+    "createdAt": "2026-12-02T19:50:11.087Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "Abercrombie35",
+      "signature": "cMaT2Kjf9dgUHBcjWjNtbDUZqZ8ZIKaVxdsmNBw5B6E"
+    }
   }
 ]
