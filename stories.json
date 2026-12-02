@@ -382,5 +382,23 @@
       "actor": "Abercrombie35",
       "signature": "1GA5RcMKqzEzaLhQ1DJzfWwRS5ezTc9vPu8W-bR_pQo"
     }
+  },
+  {
+    "id": "b59759f0-b2b7-45d5-9bc7-b94ab5bbe563",
+    "title": "Add upload feature instead of copy paste",
+    "detail": "Better script upload method",
+    "points": 3,
+    "stage": "wip",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-02T21:22:32.995Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "Euj9FaTyZ1IVXa5zl1BvBUzJqncskynHk1IUk30HmIE"
+    }
   }
 ]
