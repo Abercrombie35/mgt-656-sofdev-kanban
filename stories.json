@@ -261,7 +261,7 @@
     "title": "Script-line cue sheet and printing (US-8)",
     "detail": "Persist line-level references and attach lighting, sound and set changes; print cue sheets. Issue #15.",
     "points": 8,
-    "stage": "wip",
+    "stage": "ready",
     "issueNumber": 15,
     "issueState": "OPEN",
     "issueAssignees": [],
