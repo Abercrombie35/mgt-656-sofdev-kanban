@@ -155,7 +155,7 @@
     "title": "Invite company members with roles (US-1, part 2)",
     "detail": "Invite by email and assign roles. Membership model exists, but invite workflow is not implemented. Issue #7.",
     "points": 5,
-    "stage": "ready",
+    "stage": "building",
     "issueNumber": 7,
     "issueState": "OPEN",
     "issueAssignees": [],
