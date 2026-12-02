@@ -79,3 +79,59 @@ Redeploy Vercel before enabling the webhook. GitHub issue changes now trigger
 server-side synchronization without a browser tab; browser polling remains
 a fallback. Board edits also attempt server-side synchronization immediately
 after being saved.
+
+## MCP server for AI agents
+
+`/api/mcp` is a Model Context Protocol endpoint (stateless Streamable HTTP)
+on the same deployment, so an agent such as Claude Code can read and manage
+the board. It uses the same storage, validation and issue queue as the web UI.
+
+| Tool | Effect |
+| --- | --- |
+| `list_cards` | Read-only. All cards, or one column (`stage`), or cards whose linked GitHub issue is assigned to a login (`assignee`). |
+| `get_card` | Read-only. One card by id, with its linked issue body. |
+| `create_card` | Add a card (`title`; optional `detail`, `points`, `stage`). |
+| `update_card` | Change any of title, detail, points or column. |
+| `move_card` | Move a card to another column. |
+| `delete_card` | Remove a card that is not linked to a GitHub issue. |
+
+### Enable it on Vercel
+
+1. Create a token of at least 32 characters, for example
+   `openssl rand -hex 32`.
+2. In the Vercel project, Settings > Environment Variables, add for
+   Production:
+   - `MCP_TOKEN` (the token)
+   - `MCP_GITHUB_LOGIN` (the GitHub login agent edits are made as)
+3. Redeploy.
+
+The endpoint refuses every request while either variable is unset or the
+token is shorter than 32 characters. The login must have write permission on
+this repository, checked on every tool call, and on the source repository
+for its queued issue updates to be accepted. Anyone holding the token can
+edit the board as that login, so share it privately; to rotate or revoke it,
+change or remove `MCP_TOKEN` and redeploy.
+
+### Connect
+
+```
+claude mcp add --transport http kanban https://mgt-656-sofdev-kanban.vercel.app/api/mcp --header "Authorization: Bearer $TOKEN"
+```
+
+Any MCP client that supports Streamable HTTP with a custom header works the
+same way.
+
+### Behaviour to expect
+
+- Agent edits are committed to `board-data` as
+  `Update board by @LOGIN via MCP`, and cards an agent creates show
+  `(via MCP)` after the author name.
+- As in the web UI, a new card is queued to open a GitHub issue in the
+  source repository, and moving a linked card into or out of Done queues
+  closing or reopening its issue.
+- Cards linked to a GitHub issue and the original audited stories cannot be
+  deleted, because issue synchronization would add them back. Move them to
+  Done instead.
+
+`npm test` exercises the endpoint with the official MCP client against an
+in-memory stand-in for GitHub; it never contacts the live board.

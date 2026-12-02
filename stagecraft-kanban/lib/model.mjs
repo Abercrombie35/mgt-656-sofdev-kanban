@@ -22,3 +22,7 @@ export function applyChange(stories, change, id, author) {
   if (!stages.includes(card.stage)) throw new Error('Invalid stage.');
   return stories.map((item,i) => i === index ? card : item);
 }
+export function removeCard(stories, id) {
+  if (!stories.some(item => item.id === id)) throw new Error('Sticky note not found.');
+  return stories.filter(item => item.id !== id);
+}
