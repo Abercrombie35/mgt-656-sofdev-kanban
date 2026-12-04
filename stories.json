@@ -292,7 +292,7 @@
     "title": "Props, costumes, set & task tracker (US-9)",
     "detail": "Track production items and tasks with status and responsibility. Issue #16.",
     "points": 5,
-    "stage": "wip",
+    "stage": "ready",
     "issueNumber": 16,
     "issueState": "OPEN",
     "issueAssignees": [],
