@@ -255,7 +255,7 @@
     "title": "Actor dashboard (US-7)",
     "detail": "Show assigned role, scenes, lines, rehearsal schedule and notes. Issue #14.",
     "points": 5,
-    "stage": "backlog",
+    "stage": "wip",
     "issueNumber": 14,
     "issueState": "OPEN",
     "issueAssignees": [],
