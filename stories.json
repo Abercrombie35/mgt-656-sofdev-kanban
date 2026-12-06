@@ -311,7 +311,7 @@
   {
     "id": "qa",
     "title": "Integration testing & final demo",
-    "detail": "Verify actual staging/production flows, all role permissions and AI review workflow after remaining stories ship; prepare final demo.",
+    "detail": "Verify actual staging/production flows, all role permissions and AI review workflow after remaining stories ship; prepare final demo. Tracked as GitHub issue #55.",
     "points": 5,
     "stage": "backlog",
     "createdByName": "Default"
