@@ -409,9 +409,9 @@
   {
     "id": "5b7f0914-86e6-49cc-9c13-90202a057bbc",
     "title": "Profile feature for Cast book",
-    "detail": "User can edit their profile for how they will appear on the program",
+    "detail": "User can edit their profile for how they will appear on the program. Shipped as US-13 (GitHub issue #34). The director's view of every entry is US-15 (#51).",
     "points": 3,
-    "stage": "backlog",
+    "stage": "done",
     "createdByName": "Thomas Gould",
     "createdByLogin": "tkg9",
     "createdAt": "2026-12-02T21:23:56.975Z",
@@ -421,7 +421,7 @@
       "state": true,
       "content": true,
       "actor": "tkg9",
-      "signature": "oB5FQbkh9I4mSOL-9aP94PldpJDRJ5Hz4fRCxPfO8FM"
+      "signature": "SnzdVALR0Hw_2y-lBN8wh1NBN0dHsLUMsgaCNqzl9w0"
     }
   }
 ]
