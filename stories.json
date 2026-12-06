@@ -391,9 +391,9 @@
   {
     "id": "b59759f0-b2b7-45d5-9bc7-b94ab5bbe563",
     "title": "Add upload feature instead of copy paste",
-    "detail": "Better script upload method",
+    "detail": "Better script upload method. Shipped as US-12 (GitHub issue #33): upload a text, Word or PDF file, or import from Google Drive.",
     "points": 3,
-    "stage": "wip",
+    "stage": "done",
     "createdByName": "Thomas Gould",
     "createdByLogin": "tkg9",
     "createdAt": "2026-12-02T21:22:32.995Z",
@@ -403,7 +403,7 @@
       "state": true,
       "content": true,
       "actor": "tkg9",
-      "signature": "Euj9FaTyZ1IVXa5zl1BvBUzJqncskynHk1IUk30HmIE"
+      "signature": "oledDeBGoc3UPBDT1qPG4uYLaQbhK3yF5xofAcrpoMM"
     }
   },
   {
