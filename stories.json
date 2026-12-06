@@ -441,5 +441,23 @@
       "actor": "tkg9",
       "signature": "vrFzUHkOK7wcUbXUV5QtLCqP__qO-cZj8RgHKuwWfSQ"
     }
+  },
+  {
+    "id": "8d169af2-fb00-4853-8209-c2ef2d28de4b",
+    "title": "Remove an item from Items & tasks (US-16, #52)",
+    "detail": "As a stage manager, I want to remove an item that was added by mistake, so that the list only shows what the show needs. GitHub issue #52.",
+    "points": 2,
+    "stage": "ready",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-06T23:40:42.365Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "ddQFyNjJ0_4REwJFwrFghm1pZkSJElZkM8MyFFILcG4"
+    }
   }
 ]
