@@ -531,5 +531,23 @@
       "actor": "tkg9",
       "signature": "4atxbI7FPQHQOLUzppMX0NA7-owVkUG4jVelTRmDpcQ"
     }
+  },
+  {
+    "id": "16191cbb-ff85-426f-9fde-6f8e006c2456",
+    "title": "Production info page and production admins (US-14, #37)",
+    "detail": "As a director or executive producer, I want an info page for the production and the ability to add people, assign roles and remove them. Shipped in Sprint 3. GitHub issue #37.",
+    "points": 5,
+    "stage": "done",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-06T23:41:07.713Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "35WmOSAQ9Lfz3iB17An2y09CgbMZN2Hkole3Y--Zsp4"
+    }
   }
 ]
