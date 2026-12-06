@@ -292,7 +292,7 @@
     "title": "Props, costumes, set & task tracker (US-9)",
     "detail": "Track production items and tasks with status and responsibility. Issue #16.",
     "points": 5,
-    "stage": "ready",
+    "stage": "done",
     "issueNumber": 16,
     "issueState": "OPEN",
     "issueAssignees": [],
@@ -301,7 +301,12 @@
     ],
     "issueRelated": [],
     "issueBody": "As a stage manager, I want to track props, costumes, set items and tasks, so that nothing is missing on opening night.\n\nAcceptance criteria:\n\n- A stage manager can add an item with a type (prop, costume, set, or task) and a status.\n- The list can be filtered by type.\n- An actor can view the list and cannot edit it.\n",
-    "createdByName": "Default"
+    "createdByName": "Default",
+    "issuePending": {
+      "state": true,
+      "actor": "tkg9",
+      "signature": "cdwAyRwcFZSE9GVpGpFCLZiT57IwGUa2L3e9XSVGuEw"
+    }
   },
   {
     "id": "qa",
