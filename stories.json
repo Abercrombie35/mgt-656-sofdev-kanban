@@ -495,5 +495,23 @@
       "actor": "tkg9",
       "signature": "7ScDN-lJx5j6eIK6p-BZeqB11UdppaUxg62MVpBqJQc"
     }
+  },
+  {
+    "id": "a90e886a-1d8f-4819-a464-1ece8373255c",
+    "title": "Sprint 4 report, technical.md and README up to date on main (#56)",
+    "detail": "Due Friday 2026-12-11, 11:59 pm ET. The course grades what is on main at the deadline. GitHub issue #56.",
+    "points": 3,
+    "stage": "ready",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-06T23:40:59.888Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "04J-Jufb3y6LkBc2OaZHMUFyP7PFXLKeBj6k9jyVqv0"
+    }
   }
 ]
