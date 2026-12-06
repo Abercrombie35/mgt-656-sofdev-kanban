@@ -513,5 +513,23 @@
       "actor": "tkg9",
       "signature": "04J-Jufb3y6LkBc2OaZHMUFyP7PFXLKeBj6k9jyVqv0"
     }
+  },
+  {
+    "id": "159c26bd-c6f8-4f00-b2d8-1df4c7024443",
+    "title": "Retrospective for the final submission (#57)",
+    "detail": "Due Friday 2026-12-18. Each member adds two or three sentences as a comment on GitHub issue #57 by Tuesday 2026-12-15.",
+    "points": 2,
+    "stage": "backlog",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-06T23:41:03.795Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "4atxbI7FPQHQOLUzppMX0NA7-owVkUG4jVelTRmDpcQ"
+    }
   }
 ]
