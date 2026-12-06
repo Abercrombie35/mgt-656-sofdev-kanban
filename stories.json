@@ -477,5 +477,23 @@
       "actor": "tkg9",
       "signature": "-P_4nMYA0f0iAkKdlggVPtr6IeqFLhuiRHgc1DdgdQc"
     }
+  },
+  {
+    "id": "b2819b1a-845d-43cc-8f36-06c535effe9a",
+    "title": "Deploy production on purpose: promote script and docs (#54)",
+    "detail": "Merging to main deploys staging only. Production is promoted on purpose after a staging check, which protects the A/B run. GitHub issue #54.",
+    "points": 2,
+    "stage": "ready",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-06T23:40:56.263Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "7ScDN-lJx5j6eIK6p-BZeqB11UdppaUxg62MVpBqJQc"
+    }
   }
 ]
