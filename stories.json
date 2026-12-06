@@ -459,5 +459,23 @@
       "actor": "tkg9",
       "signature": "ddQFyNjJ0_4REwJFwrFghm1pZkSJElZkM8MyFFILcG4"
     }
+  },
+  {
+    "id": "ca6d1462-7115-4aaa-80c2-4df17aabbe26",
+    "title": "A/B test page: prove every counting rule and clear test visits (#53)",
+    "detail": "Each rule in the course's A/B section gets a test, including a click made the way the grading bot makes it. Adds a command to clear test visits before the production run. GitHub issue #53.",
+    "points": 3,
+    "stage": "building",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-06T23:40:45.977Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "-P_4nMYA0f0iAkKdlggVPtr6IeqFLhuiRHgc1DdgdQc"
+    }
   }
 ]
