@@ -447,7 +447,7 @@
     "title": "Remove an item from Items & tasks (US-16, #52)",
     "detail": "As a stage manager, I want to remove an item that was added by mistake, so that the list only shows what the show needs. GitHub issue #52.",
     "points": 2,
-    "stage": "ready",
+    "stage": "building",
     "createdByName": "Thomas Gould",
     "createdByLogin": "tkg9",
     "createdAt": "2026-12-06T23:40:42.365Z",
@@ -457,7 +457,7 @@
       "state": true,
       "content": true,
       "actor": "tkg9",
-      "signature": "ddQFyNjJ0_4REwJFwrFghm1pZkSJElZkM8MyFFILcG4"
+      "signature": "kNM0OsJCzcnyy4NSFQ4cFiev8QYpnQWmvykRVm4WlyQ"
     }
   },
   {
