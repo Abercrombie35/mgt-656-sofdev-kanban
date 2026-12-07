@@ -549,5 +549,23 @@
       "actor": "tkg9",
       "signature": "35WmOSAQ9Lfz3iB17An2y09CgbMZN2Hkole3Y--Zsp4"
     }
+  },
+  {
+    "id": "9a6a29bc-4bfb-45b2-9e92-64ddf0193885",
+    "title": "Production hardening before the A/B run (#58)",
+    "detail": "Database connections are checked before reuse, errors and one line per request go to stdout, the seed passwords come from the environment only, and a slow request no longer blocks the rest. GitHub issue #58, pull request #61.",
+    "points": 3,
+    "stage": "building",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-07T00:06:50.504Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "3-BZzTqb518CYsuGRqQMtiACcdkEflbQ-A6IA1jGIkI"
+    }
   }
 ]
