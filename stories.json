@@ -429,7 +429,7 @@
     "title": "Program book: the director sees everyone's photo and bio (US-15, #51)",
     "detail": "As a director, I want to see every company member's program photo and bio on one page, so that I can assemble the printed program and chase what is missing. GitHub issue #51.",
     "points": 3,
-    "stage": "ready",
+    "stage": "building",
     "createdByName": "Thomas Gould",
     "createdByLogin": "tkg9",
     "createdAt": "2026-12-06T23:40:38.541Z",
@@ -439,7 +439,7 @@
       "state": true,
       "content": true,
       "actor": "tkg9",
-      "signature": "vrFzUHkOK7wcUbXUV5QtLCqP__qO-cZj8RgHKuwWfSQ"
+      "signature": "Xcppuj3eizgFtevNyGvWA1gGGg666zx2In-6rZNoHRo"
     }
   },
   {
