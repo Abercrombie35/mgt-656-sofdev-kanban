@@ -603,5 +603,23 @@
       "actor": "tkg9",
       "signature": "8qmEC27h4qARceoBBs069hNRb-Tnn5-6gg4Mucs9cUU"
     }
+  },
+  {
+    "id": "c00c622f-b6a3-420e-97d8-716d07ebfb2e",
+    "title": "Playbill PDF (US-17)",
+    "detail": "Director downloads a designed playbill: cover, director’s note, then company photos and bios. Page designs on a design board first. Issue #70.",
+    "points": 8,
+    "stage": "backlog",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-07T05:29:29.117Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "H8gMxJOatDBKR_EP-HKKVCBhZXPQP17HDxGKe508tks"
+    }
   }
 ]
