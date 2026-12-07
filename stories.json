@@ -567,5 +567,23 @@
       "actor": "tkg9",
       "signature": "3-BZzTqb518CYsuGRqQMtiACcdkEflbQ-A6IA1jGIkI"
     }
+  },
+  {
+    "id": "90754270-fdf2-4459-8598-ee3990526c05",
+    "title": "CI runs a linter on every pull request (#59)",
+    "detail": "The required test check runs ruff before the tests, so a lint error blocks the merge. GitHub issue #59, pull request #64.",
+    "points": 1,
+    "stage": "building",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-07T00:06:54.150Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "onUM5amplCzIggen2YqRysGEDmCZbKVMYq9bIUYnYV0"
+    }
   }
 ]
