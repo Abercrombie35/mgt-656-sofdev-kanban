@@ -181,7 +181,7 @@
     "title": "Cast actors in roles (US-4)",
     "detail": "Link actors to script characters and their scenes. Issue #11.",
     "points": 5,
-    "stage": "ready",
+    "stage": "building",
     "issueNumber": 11,
     "issueState": "OPEN",
     "issueAssignees": [],
