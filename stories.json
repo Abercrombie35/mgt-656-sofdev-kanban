@@ -641,5 +641,23 @@
       "actor": "tkg9",
       "signature": "H8gMxJOatDBKR_EP-HKKVCBhZXPQP17HDxGKe508tks"
     }
+  },
+  {
+    "id": "02bfeab9-201d-443b-b1da-9a4aa2073ca4",
+    "title": "My part prints notes in near-white text (bug)",
+    "detail": "On paper the director's notes and scene links on My part cannot be read, so the print rules get dark text for lists and links. Issue #74.",
+    "points": 1,
+    "stage": "building",
+    "createdByName": "Thomas Gould",
+    "createdByLogin": "tkg9",
+    "createdAt": "2026-12-08T03:54:12.705Z",
+    "issueManaged": true,
+    "issuePending": {
+      "create": true,
+      "state": true,
+      "content": true,
+      "actor": "tkg9",
+      "signature": "3dQAge2dqAsSeUl1Nc2wU6RpkB_XAHhWaQdRdECi08k"
+    }
   }
 ]
