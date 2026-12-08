@@ -270,7 +270,7 @@
     "title": "Actor dashboard (US-7)",
     "detail": "Show assigned role, scenes, lines, rehearsal schedule and notes. Issue #14. Pieces: #49, #50.",
     "points": 5,
-    "stage": "building",
+    "stage": "done",
     "issueNumber": 14,
     "issueState": "OPEN",
     "issueAssignees": [],
@@ -279,7 +279,12 @@
     ],
     "issueRelated": [],
     "issueBody": "As an actor, I want to see my scenes, lines, rehearsal schedule and notes, so that I come prepared.\n\nAcceptance criteria:\n\n- An actor sees their character, the scenes they appear in, the text of those scenes, upcoming rehearsals, and notes from the director.\n- They do not see another actor's notes.\n",
-    "createdByName": "Default"
+    "createdByName": "Default",
+    "issuePending": {
+      "state": true,
+      "actor": "tkg9",
+      "signature": "M-WKaq4eaTz0PXKXN_P2U9sYNYGB-yT6-ZDoDihUqp8"
+    }
   },
   {
     "id": "cue",
