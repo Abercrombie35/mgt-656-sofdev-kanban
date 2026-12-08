@@ -575,7 +575,7 @@
     "title": "Production hardening before the A/B run (#58)",
     "detail": "Database connections are checked before reuse, errors and one line per request go to stdout, the seed passwords come from the environment only, and a slow request no longer blocks the rest. GitHub issue #58, pull request #61.",
     "points": 3,
-    "stage": "building",
+    "stage": "done",
     "createdByName": "Thomas Gould",
     "createdByLogin": "tkg9",
     "createdAt": "2026-12-07T00:06:50.504Z",
@@ -585,7 +585,7 @@
       "state": true,
       "content": true,
       "actor": "tkg9",
-      "signature": "3-BZzTqb518CYsuGRqQMtiACcdkEflbQ-A6IA1jGIkI"
+      "signature": "l4HNPDoI9EfxEwZzpykzr_d_Z_yfXvIKrwIZszRhlbc"
     }
   },
   {
