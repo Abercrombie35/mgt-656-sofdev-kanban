@@ -395,7 +395,7 @@
     "title": "Test site UI/UX and make it mobile first",
     "detail": "Requested by Hrishikesh Kayshap (@hrishikayshap). Test the current site's UI/UX and improve it with a mobile-first approach, preserving the existing design. Check key journeys on phone, tablet and desktop: login, productions, company invitations, scripts, rehearsals, attendance and cue sheets. Record usability issues and fix responsive layouts, navigation, form usability, touch targets and readability. Acceptance criteria: key flows work on small screens without unintended horizontal scrolling; controls are usable by touch and keyboard; desktop layouts remain usable; findings and fixes are documented. Tracked as US-10, GitHub issue #23.",
     "points": 3,
-    "stage": "building",
+    "stage": "done",
     "createdByName": "hrishikayshap",
     "createdByLogin": "Abercrombie35",
     "createdAt": "2026-12-02T20:45:27.092Z",
@@ -405,7 +405,7 @@
       "state": true,
       "content": true,
       "actor": "tkg9",
-      "signature": "hfigfcpjR6BKcf38v1ikdhcw0YMyLM3hW5lYKxvx9l8"
+      "signature": "5g6eqyX_-08RkNMmW9QufdH5fxHUXX1ezewuu0YTkuo"
     }
   },
   {
