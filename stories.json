@@ -228,7 +228,7 @@
     "title": "Schedule rehearsals (US-5)",
     "detail": "Select scenes, schedule sessions and determine which actors must attend; track scene readiness. Issue #12. Pieces: #47, #48.",
     "points": 8,
-    "stage": "building",
+    "stage": "done",
     "issueNumber": 12,
     "issueState": "OPEN",
     "issueAssignees": [],
@@ -237,7 +237,12 @@
     ],
     "issueRelated": [],
     "issueBody": "As a director, I want to schedule rehearsals for chosen scenes and see who must attend, so that I don't call people who aren't needed.\n\nAcceptance criteria:\n\n- A director can create a rehearsal with a start time and one or more scenes.\n- The rehearsal lists the actors cast in those scenes.\n- Actors who are not in those scenes are left off the call list.\n",
-    "createdByName": "Default"
+    "createdByName": "Default",
+    "issuePending": {
+      "state": true,
+      "actor": "tkg9",
+      "signature": "Wlx75f3kikS2V151kKDJTl8NnebMHdf7jLapFt9fxHY"
+    }
   },
   {
     "id": "attendance",
