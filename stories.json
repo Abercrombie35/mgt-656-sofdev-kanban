@@ -181,7 +181,7 @@
     "title": "Cast actors in roles (US-4)",
     "detail": "Link actors to script characters and their scenes. Issue #11.",
     "points": 5,
-    "stage": "building",
+    "stage": "done",
     "issueNumber": 11,
     "issueState": "OPEN",
     "issueAssignees": [],
@@ -190,7 +190,12 @@
     ],
     "issueRelated": [],
     "issueBody": "As a director, I want to cast actors in roles, so that each actor sees their own scenes.\n\nAcceptance criteria:\n\n- A director can name a character and assign it to a member whose role is actor.\n- An actor's page lists the scenes where that character speaks, and no others.\n- Someone who is not a member cannot open the casting page.\n",
-    "createdByName": "Default"
+    "createdByName": "Default",
+    "issuePending": {
+      "state": true,
+      "actor": "tkg9",
+      "signature": "GS6MWVEwAP6gHFOfmLQVIusZ646CgXiiLEeRZtyHv5Y"
+    }
   },
   {
     "id": "ai-expanded",
