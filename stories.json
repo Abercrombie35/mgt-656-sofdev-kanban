@@ -202,7 +202,7 @@
     "title": "Expand AI breakdown and review/save (US-3, part 2)",
     "detail": "Draft props, costumes, set pieces and lighting/sound cues; allow director to correct and save suggestions. Current implementation only drafts characters. Issue #9. Pieces: #44, #45, #46.",
     "points": 8,
-    "stage": "building",
+    "stage": "done",
     "issueNumber": 9,
     "issueState": "OPEN",
     "issueAssignees": [],
@@ -216,7 +216,12 @@
       }
     ],
     "issueBody": "As a director, I want an AI draft of the script breakdown (characters per scene, props, costumes, set pieces, cues), so that I review it instead of building it by hand.\n\nAcceptance criteria:\n\n- Only a member can open the breakdown page.\n- The server calls OpenRouter. Browser JavaScript does not.\n- `OPENROUTER_API_KEY` stays in the environment and never enters git.\n- Tests mock the HTTP call and do not call OpenRouter.\n- The draft lists characters per scene, props, costumes, set pieces, and cues.\n- If the call fails, the page still shows a draft parsed from the script text.\n\nThe character list is the Sprint 2 slice. Props, costumes, set pieces, and cues are still open.\n",
-    "createdByName": "Default"
+    "createdByName": "Default",
+    "issuePending": {
+      "state": true,
+      "actor": "tkg9",
+      "signature": "rKkgvAoWG3eUALbFhj4yxNoSIadToggR9WufsQ99jLc"
+    }
   },
   {
     "id": "rehearsal",
