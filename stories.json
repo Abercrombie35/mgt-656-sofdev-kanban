@@ -611,7 +611,7 @@
     "title": "Program photo upload fails silently (bug)",
     "detail": "A phone JPEG is refused as not a JPEG and the message is off screen, so the program entry never completes. Issue #69.",
     "points": 3,
-    "stage": "building",
+    "stage": "done",
     "createdByName": "Thomas Gould",
     "createdByLogin": "tkg9",
     "createdAt": "2026-12-07T05:29:22.561Z",
@@ -621,7 +621,7 @@
       "state": true,
       "content": true,
       "actor": "tkg9",
-      "signature": "8qmEC27h4qARceoBBs069hNRb-Tnn5-6gg4Mucs9cUU"
+      "signature": "xtvOPtvrCLZGFr3gRB_DXM5Mys3E7G--LUaj3zyP2uo"
     }
   },
   {
